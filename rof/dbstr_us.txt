@@ -518,7 +518,7 @@
 57^6^Ignites your target's skin, doing between #1 and @1 damage.^0
 57^11^Drachnid^0
 57^12^Drachnids^0
-57^18^Epic Token^0
+57^18^Epic Weapon Medals^0
 58^5^Magic^0
 58^6^Summons an earth elemental to aid you in battle.^0
 58^11^Solusek Ro^0
@@ -44637,3 +44637,11 @@
 1458120304^23^Race: Rallosian Orc<br>Type: Damage Caster<br>Confidence: Medium<br>Proficiency: Master, Tier IV<br><br>Description: The mercenary you will be assigned is a master caster of the fourth tier who exhibits an advanced proficiency in the majority of the spells and skills used in their profession. Typically, this classification consists of mercenaries that have advanced field experience and possess intermediate formal master-level education, two factors that play a critical role in defining the mercenary's confidence level and occasional tendency to flee during extremely challenging encounters. .<br><br>The mercenary's appointment to you will serve as an advancement of their mastership and the contractual, monetary obligations associated with the mercenary's services are commensurate with their experience. ^0
 1458120305^22^Tier V^0
 1458120305^23^Race: Rallosian Orc<br>Type: Damage Caster<br>Confidence: High<br>Proficiency: Master, Tier V<br><br>Description: The mercenary you will be assigned is a master caster of the fifth tier who exhibits an advanced proficiency in the full array of the spells and skills used in their profession. Typically, this classification consists of mercenaries that have advanced field experience and possess advanced formal master-level education, two factors that play a critical role in defining the mercenary's confidence level and occasional tendency to flee during extremely challenging encounters. .<br><br>The mercenary's appointment to you will serve as the finalization of their mastership and the contractual, monetary obligations associated with the mercenary's services are commensurate with their experience. ^0
+57^17^Epic Weapon Medal^0
+57^71^Epic Weapon Medal^0
+63^17^Chaos Gem^0
+63^18^Chaos Gems^0
+63^71^Chaos Gem^0
+64^17^Augment Mark^0
+64^18^Augment Marks^0
+64^71^Augment Mark^0
