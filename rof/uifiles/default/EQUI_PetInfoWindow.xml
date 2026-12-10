@@ -1950,16 +1950,16 @@
 	<Label item="CurrentPetCmds">
 	<ScreenID>CurrentPetCmds</ScreenID>
 	<Font>3</Font>
-	<Text>Active Pet Cmds</Text>
+	<Text></Text>
 	<RelativePosition>true</RelativePosition>
 	<Location>
 		<X>2</X>
 		<Y>110</Y>
 	</Location>
 	<Size>
-		<CX>108</CX>
-		<CY>12</CY>
-	</Size>
+			<CX>0</CX>
+			<CY>0</CY>
+		</Size>
 	<TextColor>
        <R>255</R>
        <G>255</G>
@@ -1971,14 +1971,14 @@
 		<!--<Font>3</Font>-->
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>30</Y>
+			<X>4</X>
+			<Y>4</Y>
 		</Location>
 		<Size>
-			<CX>108</CX>
-			<CY>26</CY>
+			<CX>118</CX>
+			<CY>30</CY>
 		</Size>
-		<GaugeOffsetY>16</GaugeOffsetY>
+		<GaugeOffsetY>18</GaugeOffsetY>
 		<Text>No Pet</Text>
 		<TextOffsetY>0</TextOffsetY>
 		<TextOffsetX>5</TextOffsetX>
@@ -2015,14 +2015,23 @@
 
 	<Gauge item="PIW_PetTargetHPGauge">
 		<ScreenID>PetTargetHPGauge</ScreenID>
+		<LeftAnchorToLeft>true</LeftAnchorToLeft>
+		<RightAnchorToLeft>false</RightAnchorToLeft>
+		<BottomAnchorToTop>true</BottomAnchorToTop>
+		<TopAnchorToTop>true</TopAnchorToTop>
+		<BottomAnchorOffset>32</BottomAnchorOffset>
+		<TopAnchorOffset>4</TopAnchorOffset>
+		<RightAnchorOffset>4</RightAnchorOffset>
+		<LeftAnchorOffset>128</LeftAnchorOffset>
+		<AutoStretch>true</AutoStretch>
 		<Font>3</Font>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>0</Y>
+			<X>128</X>
+			<Y>4</Y>
 		</Location>
 		<Size>
-			<CX>108</CX>
+			<CX>160</CX>
 			<CY>28</CY>
 		</Size>
 		<GaugeOffsetY>16</GaugeOffsetY>
@@ -2061,16 +2070,17 @@
 	</Gauge>
 	<Gauge item="PIW_Pet2HPGauge">
 		<ScreenID>Pet2HPGauge</ScreenID>
+		<Font>3</Font>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>58</Y>
+			<X>4</X>
+			<Y>38</Y>
 		</Location>
 		<Size>
-			<CX>108</CX>
-			<CY>26</CY>
+			<CX>118</CX>
+			<CY>30</CY>
 		</Size>
-		<GaugeOffsetY>16</GaugeOffsetY>
+		<GaugeOffsetY>18</GaugeOffsetY>
 		<Text>Pet 2</Text>
 		<TextOffsetY>0</TextOffsetY>
 		<TextOffsetX>5</TextOffsetX>
@@ -2106,16 +2116,17 @@
 
 	<Gauge item="PIW_Pet3HPGauge">
 		<ScreenID>Pet3HPGauge</ScreenID>
+		<Font>3</Font>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>84</Y>
+			<X>4</X>
+			<Y>72</Y>
 		</Location>
 		<Size>
-			<CX>108</CX>
-			<CY>26</CY>
+			<CX>118</CX>
+			<CY>30</CY>
 		</Size>
-		<GaugeOffsetY>16</GaugeOffsetY>
+		<GaugeOffsetY>18</GaugeOffsetY>
 		<Text>Pet 3</Text>
 		<TextOffsetY>0</TextOffsetY>
 		<TextOffsetX>5</TextOffsetX>
@@ -2153,11 +2164,11 @@
 		<ScreenID>Pet0_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>126</Y>
+			<X>4</X>
+			<Y>110</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2177,11 +2188,11 @@
 		<ScreenID>Pet1_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>126</Y>
+			<X>64</X>
+			<Y>110</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2201,11 +2212,11 @@
 		<ScreenID>Pet2_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>148</Y>
+			<X>4</X>
+			<Y>132</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2225,11 +2236,11 @@
 		<ScreenID>Pet3_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>148</Y>
+			<X>64</X>
+			<Y>132</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2249,11 +2260,11 @@
 		<ScreenID>Pet4_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>170</Y>
+			<X>4</X>
+			<Y>154</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2273,11 +2284,11 @@
 		<ScreenID>Pet5_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>170</Y>
+			<X>64</X>
+			<Y>154</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2297,11 +2308,11 @@
 		<ScreenID>Pet6_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>192</Y>
+			<X>4</X>
+			<Y>176</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2320,11 +2331,11 @@
 		<ScreenID>Pet7_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>192</Y>
+			<X>64</X>
+			<Y>176</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2344,11 +2355,11 @@
 		<ScreenID>Pet8_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>214</Y>
+			<X>4</X>
+			<Y>198</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2368,11 +2379,11 @@
 		<ScreenID>Pet9_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>214</Y>
+			<X>64</X>
+			<Y>198</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2392,11 +2403,11 @@
 		<ScreenID>Pet10_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>236</Y>
+			<X>4</X>
+			<Y>220</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2415,11 +2426,11 @@
 		<ScreenID>Pet11_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>236</Y>
+			<X>64</X>
+			<Y>220</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2438,11 +2449,11 @@
 		<ScreenID>Pet12_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>2</X>
-			<Y>258</Y>
+			<X>4</X>
+			<Y>242</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2461,11 +2472,11 @@
 		<ScreenID>Pet13_Button</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<Location>
-			<X>56</X>
-			<Y>258</Y>
+			<X>64</X>
+			<Y>242</Y>
 		</Location>
 		<Size>
-			<CX>54</CX>
+			<CX>58</CX>
 			<CY>20</CY>
 		</Size>
 		<Style_Checkbox>true</Style_Checkbox>
@@ -2585,8 +2596,8 @@
 		<ScreenID>BuffWindow</ScreenID>
 		<RelativePosition>true</RelativePosition>
 		<AutoStretch>true</AutoStretch>
-		<LeftAnchorOffset>112</LeftAnchorOffset>
-		<TopAnchorOffset>4</TopAnchorOffset>
+		<LeftAnchorOffset>128</LeftAnchorOffset>
+		<TopAnchorOffset>36</TopAnchorOffset>
 		<RightAnchorOffset>4</RightAnchorOffset>
 		<BottomAnchorOffset>4</BottomAnchorOffset>
 		<TopAnchorToTop>true</TopAnchorToTop>
@@ -2613,11 +2624,11 @@
 			<Y>160</Y>
 		</Location>
 		<Size>
-			<CX>154</CX>
-			<CY>249</CY>
+			<CX>292</CX>
+			<CY>292</CY>
 		</Size>
-		<MinHSize>112</MinHSize>
-		<MinVSize>30</MinVSize>
+		<MinHSize>268</MinHSize>
+		<MinVSize>286</MinVSize>
 		<Style_VScroll>false</Style_VScroll>
 		<Style_HScroll>false</Style_HScroll>
 		<Style_Transparent>false</Style_Transparent>
